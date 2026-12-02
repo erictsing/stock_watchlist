@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-24T18:27:53",
-  "count": 33,
+  "updatedAt": "2026-12-02T15:52:16",
+  "count": 32,
   "description": "股票监控名单（持仓 + 手动添加）。source: holding=持仓, manual=手动添加",
   "items": [
     {
@@ -71,11 +71,6 @@
     {
       "code": "US.GOOGL",
       "name": "谷歌-A",
-      "source": "holding"
-    },
-    {
-      "code": "US.IWM",
-      "name": "罗素2000ETF-iShares",
       "source": "holding"
     },
     {
